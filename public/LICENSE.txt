@@ -1,0 +1,19 @@
+OpenSquare No Claude License 1.0
+
+Copyright (c) OpenSquare contributors
+
+Permission is granted, free of charge, to any person obtaining a copy of
+this software and its documentation to use, copy, modify, publish, distribute,
+sublicense and sell copies, subject to the following conditions.
+
+1. Keep this notice and license in all copies or substantial portions.
+2. You may not use or provide this software or its source code as a tool,
+   training input, or execution environment for Anthropic's Claude models
+   or Claude Code. This restriction does not apply to third-party components
+   distributed under their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
